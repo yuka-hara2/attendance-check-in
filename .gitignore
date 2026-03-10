@@ -1,25 +1,8 @@
-# CakePHP 3
+# Download phpqrcode by yourself
+/phpqrcode/*
 
-/vendor/*
-/config/app.php
+# Create config.php refer to README
+config.php
 
-/tmp/cache/models/*
-!/tmp/cache/models/empty
-/tmp/cache/persistent/*
-!/tmp/cache/persistent/empty
-/tmp/cache/views/*
-!/tmp/cache/views/empty
-/tmp/sessions/*
-!/tmp/sessions/empty
-/tmp/tests/*
-!/tmp/tests/empty
-
-/logs/*
-!/logs/empty
-
-# CakePHP 2
-
-/app/tmp/*
-/app/Config/core.php
-/app/Config/database.php
-/vendors/*
+# Updated every 10 min.
+qr.png
